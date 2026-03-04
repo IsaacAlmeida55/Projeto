@@ -1,0 +1,156 @@
+* {
+  padding: 0;
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  box-sizing: border-box;
+}
+nav {
+  margin-top: 32px;
+  margin-left: 42px;
+}
+
+.menu-link {
+  margin-right: 32px;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: 0.88px;
+  text-align: center;
+  color: #17233d;
+  text-decoration: none;
+}
+
+.menu-link:hover {
+  text-decoration: underline;
+}
+
+.menu-btn {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 100%;
+  color: #fff;
+  letter-spacing: 1px;
+  background-color: #6fbf44;
+  border-radius: 6px;
+  border: 1px solid #6fbf44;
+  padding: 20px;
+  cursor: pointer;
+}
+
+.menu-btn:hover {
+  background-color: rgba(111, 191, 68, 0.795);
+}
+.menu-btn:active {
+  background-color: rgba(111, 191, 68, 0.299);
+}
+
+img {
+  width: 595px;
+  height: 500px;
+  margin-left: 121px;
+  margin-top: 177px;
+  display: inline-block;
+}
+.main-content {
+  display: inline-block;
+  margin-bottom: 300px;
+  margin-left: 82px;
+}
+h1 {
+  width: 582px;
+  margin-bottom: 47px;
+  font-weight: 700;
+  font-size: 62px;
+  line-height: 82px;
+  letter-spacing: 0.6px;
+  color: #161a49;
+}
+p {
+  width: 493px;
+  margin-bottom: 55px;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 33px;
+  letter-spacing: 0.5px;
+}
+.learn-more {
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 1px;
+  color: #6fbf44;
+  text-decoration: none;
+}
+
+.learn-more:hover {
+  text-decoration: underline;
+}
+
+@media screen and (max-width: 750px) {
+  * {
+    padding: 0;
+    margin: 0;
+  }
+  .menu-link {
+    display: none;
+  }
+  main {
+    display: flex;
+    flex-direction: column-reverse;
+    align-content: center;
+  }
+  .menu-btn {
+    display: block;
+    width: 91px;
+    height: 31px;
+    font-size: 12px;
+    line-height: 100%;
+    letter-spacing: 1px;
+    margin-left: 400px;
+    text-align: center;
+    padding: 10px;
+  }
+  img {
+    display: inline-block;
+    padding: 0;
+    margin: 0;
+    width: 312px;
+    height: 288px;
+    margin-left: 120px;
+    margin-top: 59px;
+  }
+  .main-content {
+    display: inline-block;
+    padding: 0;
+    margin: 0;
+  }
+  h1 {
+    display: block;
+    text-align: center;
+    font-size: 30px;
+    line-height: 30px;
+    letter-spacing: 0.6px;
+    margin-top: 76px;
+    margin-right: 122px;
+    margin-left: 122px;
+    width: 278px;
+    height: 60px;
+  }
+  p {
+    font-size: 18px;
+    line-height: 33px;
+    letter-spacing: 0.5px;
+    text-align: center;
+    margin-left: 123px;
+    margin-right: 123px;
+    width: 304px;
+    height: 165px;
+  }
+  .learn-more {
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 1px;
+    text-align: center;
+    margin-left: 220px;
+  }
+}
